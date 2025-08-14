@@ -1,0 +1,4 @@
+enum BleConnectionState {
+  connected,
+  disconnected,
+}

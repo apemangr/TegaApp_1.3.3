@@ -1,0 +1,2 @@
+C:/Users/guill/OneDrive/Desktop/TegaAppFIX/android/app/.cxx/RelWithDebInfo/41655u10/x86/CMakeFiles/edit_cache.dir
+C:/Users/guill/OneDrive/Desktop/TegaAppFIX/android/app/.cxx/RelWithDebInfo/41655u10/x86/CMakeFiles/rebuild_cache.dir

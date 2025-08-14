@@ -1,0 +1,2 @@
+C:/Users/guill/Downloads/TegaIOT-main/TegaIOT-test/android/app/.cxx/Debug/6p2z5a4j/x86/CMakeFiles/edit_cache.dir
+C:/Users/guill/Downloads/TegaIOT-main/TegaIOT-test/android/app/.cxx/Debug/6p2z5a4j/x86/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,2 @@
+C:/Users/guill/OneDrive/Documentos/TegaAppFIX/android/app/.cxx/RelWithDebInfo/40277311/arm64-v8a/CMakeFiles/edit_cache.dir
+C:/Users/guill/OneDrive/Documentos/TegaAppFIX/android/app/.cxx/RelWithDebInfo/40277311/arm64-v8a/CMakeFiles/rebuild_cache.dir

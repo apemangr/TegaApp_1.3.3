@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "160560020900",
+    "project_id": "adscan-bafb2",
+    "storage_bucket": "adscan-bafb2.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:160560020900:android:aa1bf7a33c07d2a8db9531",
+        "android_client_info": {
+          "package_name": "com.kupfer.adscan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDhSxBrWrmq6xvlDOIgH7kePlDTDdzDAyU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
